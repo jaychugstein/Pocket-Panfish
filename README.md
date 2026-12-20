@@ -100,7 +100,7 @@ The ready-made files are in [`release/`](release/):
   `art.py`, `gord.py`, `gordtitle.py` and `title2.py` (the underwater title and sound screens), then `fxpack.py`,
   which writes `fxdata.h` and the FX data.
 
-The web player in `docs/` uses [Ardens](https://github.com/tiberiusbrown/arduboy_emulator)
+The web player in `docs/` uses [Ardens](https://github.com/tiberiusbrown/Ardens)
 by tiberiusbrown (see `docs/ARDENS_LICENSE.txt`).
 
 ## Credits
