@@ -7,9 +7,14 @@ for a living, needs **one of each of the 7 kinds of fish** in the lake to win th
 Row along the lake, drop your line, and hook each fish by the head, while dodging sunken
 logs, snapping turtles and line-cutting gar.
 
-By **jaychugstein** · MIT License · Arduboy FX / FX-C (uses the FX flash chip).
+By **Jay Chugstein** (jaychugstein) · MIT License · Arduboy FX / FX-C (uses the FX flash chip).
 
-**Play it in your browser:** https://jaychugstein.github.io/Pocket-Panfish/ (works on phones too)
+## Get it
+
+- **In your browser:** [play it now](https://jaychugstein.github.io/Pocket-Panfish/) (works on phones too)
+- **On your Arduboy FX or FX-C:** get the `.arduboy` file from [Releases](https://github.com/jaychugstein/Pocket-Panfish/releases/latest)
+- **On your POOM:** [install it from this page](https://jaychugstein.github.io/POOM-Apps/#arduboy)
+- **All 15 of my games at once:** [The Jay Chugstein Collection](https://github.com/jaychugstein/Arduboy-Collection)
 
 <table>
 <tr><td><img src="images/screenshot1.png" width="384"></td><td><img src="images/screenshot-larry.png" width="384"></td></tr>
@@ -97,3 +102,23 @@ The ready-made files are in [`release/`](release/):
 
 The web player in `docs/` uses [Ardens](https://github.com/tiberiusbrown/arduboy_emulator)
 by tiberiusbrown (see `docs/ARDENS_LICENSE.txt`).
+
+## Credits
+
+Made by Jay Chugstein (jaychugstein). I didn't make the parts below. These people did, and I'm grateful to every one of them.
+
+| What | Who | Licence |
+| --- | --- | --- |
+| [Arduboy2](https://github.com/MLXXXp/Arduboy2) | Scott Allen, from the [Arduboy library](https://github.com/Arduboy/Arduboy) by Kevin Bates and others | BSD-3-Clause |
+| [ArduboyFX](https://github.com/MrBlinky/ArduboyFX) | Mr.Blinky | CC0 |
+| [ArduboyTones](https://github.com/MLXXXp/ArduboyTones) | Scott Allen | MIT |
+| [Arduino AVR core](https://github.com/arduino/ArduinoCore-avr) | Arduino and its contributors | LGPL-2.1 |
+| [Ardens](https://github.com/tiberiusbrown/Ardens), the emulator that runs the browser version | Peter Brown | [MIT](docs/ARDENS_LICENSE.txt) |
+| [Noto](https://github.com/notofonts) lettering | Google, with Adobe for the CJK fonts | SIL Open Font License |
+| [DejaVu](https://github.com/dejavu-fonts/dejavu-fonts) lettering | The DejaVu team, based on Bitstream Vera | Bitstream Vera licence |
+
+The [Arduboy](https://www.arduboy.com) was created by Kevin Bates. This is a fan-made game. It isn't made, approved or supported by Arduboy.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
