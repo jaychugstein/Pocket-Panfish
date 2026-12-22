@@ -12,9 +12,12 @@ By **Jay Chugstein** (jaychugstein) · MIT License · Arduboy FX / FX-C (uses th
 ## Get it
 
 - **In your browser:** [play it now](https://jaychugstein.github.io/Pocket-Panfish/) (works on phones too)
-- **On your Arduboy FX or FX-C:** get the `.arduboy` file from [Releases](https://github.com/jaychugstein/Pocket-Panfish/releases/latest)
+- **On your Arduboy, the easy way:** [open this page and click once](https://jaychugstein.github.io/Arduboy-Collection/). It puts all 15 of my games on an FX or FX-C, this one included, and replaces what's on there now
+- **Just this game, on an Arduboy FX-C** (USB-C socket): [download PocketPanfish-FX-C.arduboy](https://github.com/jaychugstein/Pocket-Panfish/raw/main/release/PocketPanfish-FX-C.arduboy)
+- **Just this game, on an Arduboy FX** (micro USB socket): get PocketPanfish.arduboy from [Releases](https://github.com/jaychugstein/Pocket-Panfish/releases/latest)
+- To put a download on, open the [Arduboy Web Flasher](https://bateske.github.io/ArduboyWebFlasher/) in Chrome or Edge and pick the file
 - **On your POOM:** [install it from this page](https://jaychugstein.github.io/POOM-Apps/#arduboy)
-- **All 15 of my games at once:** [The Jay Chugstein Collection](https://github.com/jaychugstein/Arduboy-Collection)
+- **All 15 of my games together:** [The Jay Chugstein Collection](https://github.com/jaychugstein/Arduboy-Collection)
 
 <table>
 <tr><td><img src="images/screenshot1.png" width="384"></td><td><img src="images/screenshot-larry.png" width="384"></td></tr>
@@ -83,10 +86,10 @@ treasure chest is worth 2,000.
 
 The ready-made files are in [`release/`](release/):
 
-- `PocketPanfish.arduboy`: the package for the Arduboy FX cart builders and tools
+- `PocketPanfish.arduboy` (FX) and `PocketPanfish-FX-C.arduboy` (FX-C): the package for the Arduboy FX cart builders and tools
   (includes the game, its FX data, its 4 KB save block and the cart image).
 - `PocketPanfish.hex`, `PocketPanfish-fxdata.bin`, `PocketPanfish-fxsave.bin`, `title.png`:
-  the same files on their own.
+  the FX files on their own.
 
 ## Building it yourself
 
